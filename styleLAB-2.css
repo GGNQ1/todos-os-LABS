@@ -1,0 +1,19 @@
+* {
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    background-color:darkgray;
+}
+
+h1 {
+    color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+table {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

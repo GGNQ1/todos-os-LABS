@@ -1,0 +1,29 @@
+body{
+    background-color: #dfefff;
+    font-family: Arial;
+    text-align: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+    gap: 10px;
+}
+
+input, textarea, button{
+    padding: 10px;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}

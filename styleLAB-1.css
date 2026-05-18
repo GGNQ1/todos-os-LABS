@@ -1,0 +1,44 @@
+p {
+    color:aqua;
+    font-size: 18pt;
+}
+.teste {
+    color: brown;
+}
+.teste2 {
+    color:blueviolet;
+}
+.teste3 {
+    color:chartreuse;
+}
+a:hover{
+    color:magenta;
+}
+
+h1 {
+    text-align: center;
+}
+
+.Nome {
+    color:rgb(29, 252, 0);
+}
+
+#PS5 {
+    color:gold;
+}
+
+#Futebol {
+    color:aquamarine;
+}
+
+#Namorada {
+    color:darkmagenta;
+}
+
+#Netflix {
+    color:brown
+}
+
+#Passear {
+    color:deeppink;
+}

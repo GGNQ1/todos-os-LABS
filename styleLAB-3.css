@@ -1,0 +1,143 @@
+body {
+    background-color:azure;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.pagina {
+    width: 1000px;
+    margin: 20px auto;
+    background-color:white;
+    border: 1px solid gray;
+}
+
+header {
+    position: relative;
+    background-color:beige; 
+    border: 3px solid blue; 
+    height: 130px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    line-height: 130px;
+    color: green;
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+}
+
+.logo-esq,
+.logo-dir {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 70px;
+    width: auto;
+}
+
+.logo-esq {
+    left: 30px;
+}
+
+.logo-dir {
+    right: 30px;
+}
+
+nav {
+    background-color:deepskyblue;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 12px 0;
+}
+
+nav li {
+    margin: 0 40px;
+    color: darkred;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px 80px;
+    text-align: center;
+}
+
+section h2 {
+    font-family: "Times New Roman", serif;
+}
+
+section p {
+    text-align: justify;
+    font-size: 20px;
+}
+
+.livros {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+.livros img {
+    height: 340px;
+}
+
+.fei {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 25px;
+}
+
+.fei img {
+    width: 350px;
+}
+
+table {
+    margin: 20px auto;
+    border: 3px dashed red;
+    padding: 10px;
+}
+
+th, td {
+    padding: 8px 20px;
+}
+
+.box-amarela {
+    background-color: yellow;
+    width: 70%;
+    margin: 20px auto;
+    padding: 10px;
+    text-align: left;
+}
+
+footer {
+    position: relative;
+    background-color: beige; 
+    border-top: 3px solid blue; 
+    text-align: center;
+    padding: 30px;
+    font-family: "Comic Sans MS";
+    font-size: 15pt;
+}
+
+.logo-html,
+.logo-css {
+    position: absolute;
+    bottom: 30px;
+    height: 50px;
+    width: auto;
+}
+
+.logo-html {
+    left: 30px;
+}
+
+.logo-css {
+    right: 30px;
+}
